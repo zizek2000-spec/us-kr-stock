@@ -88,6 +88,17 @@
         "corporateAction": false,
         "sourceUrl": "https://finance.yahoo.com/quote/SPY/history/",
         "observedAt": "2026-10-22T23:31:21.825Z"
+      },
+      {
+        "openAt": "2026-12-17T14:30:00.000Z",
+        "closeAt": "2026-12-17T21:00:00.000Z",
+        "open": 704.9099731445312,
+        "high": 719.239990234375,
+        "low": 704.8699951171875,
+        "close": 719.1400146484375,
+        "corporateAction": false,
+        "sourceUrl": "https://finance.yahoo.com/quote/SPY/history/",
+        "observedAt": "2026-12-17T23:47:26.781Z"
       }
     ]
   }
